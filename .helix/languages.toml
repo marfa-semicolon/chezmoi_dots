@@ -1,0 +1,5 @@
+[[language]]
+name = "lua"
+workspace-lsp-roots = [
+  "dot_config/hypr/"
+]
