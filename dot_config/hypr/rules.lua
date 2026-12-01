@@ -32,5 +32,9 @@ hl.window_rule({
   no_blur = true
 })
 
-
+hl.window_rule({
+  name = "no drag",
+  match = { float = false },
+  no_xdg_drags = true
+})
 
