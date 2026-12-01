@@ -54,8 +54,14 @@ hl.bind(mainMod .. " + F7", hl.dsp.exec_cmd("pactl set-source-mute @DEFAULT_SOUR
 hl.bind("Print", hl.dsp.exec_cmd('pidof slurp || grim -g "$(slurp)" - | wl-copy'))
 
 -- Brightness
-hl.bind(mainMod .. " + bracketright", hl.dsp.exec_cmd("light -A 5"))
-hl.bind(mainMod .. " + bracketleft", hl.dsp.exec_cmd("light -U 5"))
+hl.bind(mainMod .. " + bracketright", hl.dsp.exec_cmd("light -A 5"), {
+    locked = true,
+    repeating = true,
+})
+hl.bind(mainMod .. " + bracketleft", hl.dsp.exec_cmd("light -U 5"), {
+    locked = true,
+    repeating = true,
+})
 -- Window swapping (tiled) — note: these share keys with moveactive below;
 -- Hyprland will use swapwindow for tiled windows and moveactive only applies
 -- when the window is floating. They are kept separate here as in the original.
