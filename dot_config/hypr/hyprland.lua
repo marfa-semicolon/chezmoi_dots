@@ -7,4 +7,4 @@ require("rules")
 require("devs")
 require("monitor")
 
-
+require("plugins/dynamic_cursor")
