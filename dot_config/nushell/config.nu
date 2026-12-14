@@ -133,6 +133,57 @@ $env.MANPAGER = "sh -c 'sed -u -e \"s/\\x1B\\[[0-9;]*m//g; s/.\\x08//g\" | bat -
 $env.config.edit_mode = 'helix'
 $env.config.cursor_shape.helix_insert = 'line'
 $env.config.cursor_shape.helix_normal = 'block'
+$env.config.keybindings ++= [
+	{
+		modifier: Control
+		mode: helix_insert
+		keycode: Char_l
+		event: {until: [{send: HistoryHintComplete} {send: MenuRight} {send: Right} ]}
+	}
+	{
+		modifier: Control
+		mode: helix_insert
+		keycode: Char_h
+		event: {until: [{send: MenuLeft} {send: Left} ]}
+	}
+	{
+		modifier: Control
+		mode: helix_insert
+		keycode: Char_k
+		event: {until: [{send: MenuUp} {send: Up} ]}
+	}
+	{
+		modifier: Control
+		mode: helix_insert
+		keycode: Char_j
+		event: {until: [{send: MenuDown} {send: Down} ]}
+	}
+	# disabling arrows
+	{
+		modifier: none
+		mode: [helix_insert, helix_normal]
+		keycode: Right
+		event: null
+	}
+	{
+		modifier: none
+		mode: [helix_insert, helix_normal]
+		keycode: Left
+		event: null
+	}
+	{
+		modifier: none
+		mode: [helix_insert, helix_normal]
+		keycode: Up
+		event: null
+	}
+	{
+		modifier: none
+		mode: [helix_insert, helix_normal]
+		keycode: Down
+		event: null
+	}
+]
 
 # PATH
 $env.PATH = [
