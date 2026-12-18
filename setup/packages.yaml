@@ -1,0 +1,97 @@
+---
+pacman:
+  # Essential utilities
+  - [curl, wget, unzip, desktop-file-utils, figlet, mirro-rs]
+  # Development tools
+  - [base-devel, git, git-delta]
+  # Programming runtimes and package managers
+  - [npm, bun]
+  # Editors and language tooling
+  - [helix, yamlfmt, shfmt, taplo-cli, ty, jedi-language-server, python-lsp-server, zed]
+  # Browsers
+  - [firefox-developer-edition]
+  # Terminal and shell
+  - [kitty, starship, zoxide, bat, ripgrep, fzf]
+  # File management and synchronization
+  - [yazi, nemo, syncthing, rclone]
+  - [gvfs, glib2, gvfs-mtp, gvfs-afc, gvfs-gphoto2, gvfs-nfs, gvfs-smb, gvfs-dnssd, gvfs-goa, gvfs-onedrive, gvfs-wsdd, xdg-user-dirs]
+  # Version control
+  - [git, git-delta]
+  # Containers and virtualization
+  - [docker, docker-buildx, docker-compose]
+  # Networking and VPN
+  - [networkmanager, openvpn, wireguard-tools, systemd-resolvconf, proton-vpn-gtk-app]
+  # Desktop environments and compositors
+  - [sway, swaybg, swayidle, hyprland, hypridle, hyprlock, hyprpaper, hyprshutdown, hyprsunset, picom, hyprpm]
+  # Desktop utilities
+  - [dunst, rofi-wayland, rofi-calc, waybar, inotify-tools, hyprpolkitagent]
+  # Wayland utilities
+  - [wl-clipboard, wev, grim, wf-recorder, slurp, hyprshot]
+  - [xdg-desktop-portal-hyprland]
+  # Appearance and toolkit configuration
+  - [qt5ct, qt6ct, nwg-look, qt5-wayland, qt6-wayland, layer-shell-qt]
+  # Input methods
+  - [fcitx5-im, fcitx5-anthy, fcitx5-configtool]
+  # Fonts
+  - [ttf-jetbrains-mono-nerd, noto-fonts, noto-fonts-cjk, noto-fonts-emoji, otf-font-awesome]
+  # System information and monitoring
+  - [fastfetch, btop, bottom, systemctl-tui, netwatch]
+  # Audio
+  - [pipewire, pipewire-pulse, wireplumber, pavucontrol, easyeffects]
+  # Multimedia
+  - [mpv, eog, gthumb, imagemagick, termusic]
+  # Documents and office
+  - [okular, libreoffice-still, readest]
+  # Documentation
+  - [man-db, man-pages, tldr]
+  # Productivity
+  - [superproductivity]
+  # install anki
+  - anki
+  # Miscellaneous
+  - [hyprpolkitagent]
+aur:
+  # install tablet driver
+  - opentabletdriver
+  # install pacman-static
+  - pacman-static
+  # install browser
+  - zen-browser-bin
+  - brave-bin
+  - helium-browser-bin
+  # install appimagelauncher
+  - appimagelauncher
+  # install sway utils
+  - swaylock-effects
+  - light
+  # install LSP & formatter
+  - lemminx
+  - zprint-bin
+  # install OCR program
+  - quicksnip-git
+  # install document utils
+  - onlyoffice-bin
+  - logseq-desktop-bin
+  # install file manager
+  - simple-mtpfs
+  # install neru
+  - neru-bin
+  # install qdiskinfo
+  - qdiskinfo-bin
+  - superhtml-bin
+bun:
+  - vscode-langservers-extracted
+  - dockerfile-language-server-nodejs
+  - "@microsoft/compose-language-service"
+  - "@tailwindcss/language-server"
+  - bash-language-server
+  - typescript
+  - typescript-language-server
+  - "@vue/language-server"
+  - prettier
+  - sql-language-server
+  - "@vtsls/language-server"
+cargo:
+  - emmylua_ls
+  - emmylua_check
+  - emmylua_doc_cli
