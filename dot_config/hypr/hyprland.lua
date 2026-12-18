@@ -8,3 +8,5 @@ require("devs")
 require("monitor")
 
 require("plugins/dynamic_cursor")
+require("plugins/macos_zoom")
+require("plugins/hyprcapture")

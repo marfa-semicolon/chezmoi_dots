@@ -1,6 +1,6 @@
 local mainMod = "SUPER"
 local terminal = "kitty"
-
+ 
 -- Custom binds
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("rofi -show drun"))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("rofi -show run"))
@@ -51,7 +51,11 @@ hl.bind(mainMod .. " + F1", hl.dsp.exec_cmd("pactl set-sink-mute @DEFAULT_SINK@ 
 hl.bind(mainMod .. " + F7", hl.dsp.exec_cmd("pactl set-source-mute @DEFAULT_SOURCE@ toggle"))
 
 -- Screenshot
-hl.bind("Print", hl.dsp.exec_cmd('pidof slurp || grim -g "$(slurp)" - | wl-copy'))
+-- hl.bind("Print", hl.dsp.exec_cmd('pidof slurp || grim -g "$(slurp)" - | wl-copy'))
+hl.bind("Print", function()
+
+hl.plugin.hyprcapture.open_editor()
+end)
 
 -- Brightness
 hl.bind(mainMod .. " + bracketright", hl.dsp.exec_cmd("light -A 5"), {
