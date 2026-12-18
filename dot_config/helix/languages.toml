@@ -84,7 +84,6 @@ name = "@vue/typescript-plugin"
 location = "/home/marfa/.npm-global/lib/node_modules/@vue/language-server/"
 languages = ["vue"]
 
-
 [[language]]
 name = "toml"
 auto-format = false
@@ -98,6 +97,20 @@ indent = { tab-width = 2, unit = "  " }
 
 [language-server.kotlin-language-server]
 command = "kotlin-language-server"
+
+[[language]]
+name = "javascript"
+language-servers = [ "vtsls" ]
+auto-format = false
+
+[[language]]
+name = "typescript"
+language-servers = [ "vtsls" ]
+auto-format = false
+
+[language-server.vtsls]
+command = "vtsls"
+args = ["--stdio"]
 
 [[language]]
 name = "kotlin"
